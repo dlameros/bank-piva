@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 155" fill="none">
+  <g stroke="#0D1217" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Red felt cone draped to the right -->
+    <path d="M26 106 C32 48, 86 14, 146 28 C176 35, 194 58, 192 84 C174 70, 152 60, 130 62 C118 63, 128 96, 132 110 Z" fill="#C43328"/>
+    <!-- Highlight fold -->
+    <path d="M56 76 C68 46, 102 30, 134 38" stroke="#E85A4E" stroke-width="6" fill="none" opacity="0.72"/>
+    <!-- Shadow fold -->
+    <path d="M132 62 C154 60, 174 68, 190 82 C164 80, 144 74, 130 74 Z" fill="#942119" stroke="none"/>
+    <!-- Fluffy pom-pom -->
+    <circle cx="192" cy="96" r="18" fill="#FFFDF7"/>
+    <path d="M185 89 C188 85, 194 84, 198 87" stroke="#E7DCC2" stroke-width="3" fill="none"/>
+    <!-- Cozy pine sprig & holly berries -->
+    <path d="M40 100 L16 84 M42 104 L12 99 M44 96 L28 72" stroke="#5C9B64" stroke-width="6"/>
+    <path d="M40 100 L16 84 M42 104 L12 99 M44 96 L28 72" stroke="#0D1217" stroke-width="1.6"/>
+    <circle cx="44" cy="98" r="7" fill="#D94236" stroke-width="3"/>
+    <circle cx="56" cy="93" r="6.5" fill="#B8332A" stroke-width="3"/>
+    <!-- Fluffy cream fur cuff matching can oval rim -->
+    <path d="M18 112 C12 98, 28 88, 44 92 C58 84, 78 86, 90 92 C108 86, 126 92, 136 102 C148 106, 148 126, 132 132 C112 140, 86 142, 60 138 C36 134, 18 128, 18 112 Z" fill="#FFFDF7"/>
+    <!-- Subtle warm shadow along bottom of cuff -->
+    <path d="M28 124 C56 134, 98 134, 130 124" stroke="#E3D5B6" stroke-width="4" fill="none"/>
+  </g>
+</svg>
