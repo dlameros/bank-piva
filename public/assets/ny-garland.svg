@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120" fill="none">
+  <!-- Pine needles cluster (retro inked cel-shaded style) -->
+  <g stroke="#0D1217" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back pine layer -->
+    <path d="M128 36 C96 20, 62 18, 22 36 C44 42, 68 48, 92 48 C108 48, 120 44, 128 36Z" fill="#3E7347"/>
+    <path d="M152 36 C184 20, 218 18, 258 36 C236 42, 212 48, 188 48 C172 48, 160 44, 152 36Z" fill="#3E7347"/>
+    <!-- Front pine branches -->
+    <path d="M134 38 C106 38, 72 48, 38 72 C62 66, 92 64, 118 54 Z" fill="#4F8A56"/>
+    <path d="M146 38 C174 38, 208 48, 242 72 C218 66, 188 64, 162 54 Z" fill="#4F8A56"/>
+    <path d="M124 30 C102 10, 74 8, 52 16 C74 22, 98 30, 116 38 Z" fill="#5CA264"/>
+    <path d="M156 30 C178 10, 206 8, 228 16 C206 22, 182 30, 164 38 Z" fill="#5CA264"/>
+    <path d="M140 42 C122 58, 108 74, 102 88 C122 76, 134 62, 140 50 C146 62, 158 76, 178 88 C172 74, 158 58, 140 42 Z" fill="#4F8A56"/>
+
+    <!-- Needle ticks -->
+    <path d="M46 36 L62 32 M68 38 L86 33 M94 42 L108 38" stroke="#254A2B" stroke-width="1.8"/>
+    <path d="M234 36 L218 32 M212 38 L194 33 M186 42 L172 38" stroke="#254A2B" stroke-width="1.8"/>
+
+    <!-- Hanging strings for baubles (visible on dark theme) -->
+    <line x1="76" y1="54" x2="76" y2="76" stroke="#CFC4B2" stroke-width="2"/>
+    <line x1="140" y1="52" x2="140" y2="72" stroke="#CFC4B2" stroke-width="2"/>
+    <line x1="204" y1="54" x2="204" y2="76" stroke="#CFC4B2" stroke-width="2"/>
+
+    <!-- Left Crimson Bauble -->
+    <rect x="70" y="72" width="12" height="7" rx="2" fill="#F0C156" stroke-width="2"/>
+    <circle cx="76" cy="94" r="16" fill="#B8332A"/>
+    <path d="M67 88 C68 83, 73 81, 76 82" stroke="#FFF9EB" stroke-width="3" fill="none" opacity="0.85"/>
+    <circle cx="70" cy="93" r="1.8" fill="#F8D474" stroke="none"/>
+    <circle cx="82" cy="98" r="1.6" fill="#F8D474" stroke="none"/>
+
+    <!-- Center Golden Bauble -->
+    <rect x="134" y="68" width="12" height="7" rx="2" fill="#B8332A" stroke-width="2"/>
+    <circle cx="140" cy="92" r="18" fill="#F0C156"/>
+    <path d="M123 92 C131 85, 149 85, 157 92" stroke="#B8332A" stroke-width="2.6" fill="none"/>
+    <path d="M130 85 C132 79, 137 78, 140 79" stroke="#FFFDF7" stroke-width="3" fill="none" opacity="0.9"/>
+
+    <!-- Right Cream-Gold Bauble -->
+    <rect x="198" y="72" width="12" height="7" rx="2" fill="#F0C156" stroke-width="2"/>
+    <circle cx="204" cy="94" r="16" fill="#D94A3E"/>
+    <path d="M195 88 C196 83, 201 81, 204 82" stroke="#FFF9EB" stroke-width="3" fill="none" opacity="0.85"/>
+    <path d="M204 88 L206 93 L211 94 L206 96 L204 101 L202 96 L197 94 L202 93 Z" fill="#F8D474" stroke-width="1.4"/>
+
+    <!-- Crimson ribbon bow in center -->
+    <path d="M138 36 C126 16, 102 22, 106 38 C109 48, 128 45, 138 40 Z" fill="#B8332A"/>
+    <path d="M142 36 C154 16, 178 22, 174 38 C171 48, 152 45, 142 40 Z" fill="#B8332A"/>
+    <path d="M134 42 L118 68 L128 63 L134 70 L140 44 Z" fill="#C84238"/>
+    <path d="M146 42 L162 68 L152 63 L146 70 L140 44 Z" fill="#C84238"/>
+    <ellipse cx="140" cy="39" rx="9" ry="7" fill="#D94236"/>
+
+    <!-- Holly berries -->
+    <circle cx="102" cy="48" r="4.5" fill="#B8332A" stroke-width="2"/>
+    <circle cx="96" cy="54" r="4.2" fill="#D94236" stroke-width="2"/>
+    <circle cx="178" cy="48" r="4.5" fill="#B8332A" stroke-width="2"/>
+    <circle cx="184" cy="54" r="4.2" fill="#D94236" stroke-width="2"/>
+
+    <!-- Sparkles -->
+    <path d="M36 52 L39 59 L46 61 L39 63 L36 70 L33 63 L26 61 L33 59 Z" fill="#F8D474" stroke-width="1.8"/>
+    <path d="M244 52 L247 59 L254 61 L247 63 L244 70 L241 63 L234 61 L241 59 Z" fill="#F8D474" stroke-width="1.8"/>
+  </g>
+</svg>
