@@ -1,0 +1,15 @@
+[Unit]
+Description=Bank Piva (Node.js + SQLite)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/bank-piva
+EnvironmentFile=/opt/bank-piva/.env
+ExecStart=/usr/bin/node --no-warnings=ExperimentalWarning --dns-result-order=ipv4first server.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
