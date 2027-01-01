@@ -1,0 +1,32 @@
+# Production HTTPS for pivbank29.ru (90-day Let's Encrypt cert, auto-renewed by Caddy).
+# Also redirects www.pivbank29.ru and old raw-IP links (84.201.130.165) to https://pivbank29.ru.
+{
+	default_sni 84.201.130.165
+}
+
+pivbank29.ru {
+	encode gzip
+
+	request_body {
+		max_size 60MB
+	}
+
+	reverse_proxy 127.0.0.1:3000 {
+		# Disable buffering for real-time SSE (/api/events)
+		flush_interval -1
+	}
+}
+
+www.pivbank29.ru {
+	redir https://pivbank29.ru{uri} permanent
+}
+
+84.201.130.165 {
+	tls {
+		issuer acme {
+			profile shortlived
+		}
+	}
+
+	redir https://pivbank29.ru{uri} permanent
+}
